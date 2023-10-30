@@ -17,7 +17,9 @@ def freq_calculations(inputs):
         cumlsum_inputs += cumlsum_inputs[-1]
 ```
 
-I visisted the algorithm and I think there is nothing wrong with the approach. The last line of the algorithm makes sure, that after we did a full run through cumlsum_imputs, we increment every entry by the last entry which reflects the sum of all initial frequencies. And here lies the problem.
+I think there is nothing wrong with the approach. The last line of the algorithm makes sure, that after we did a full run through cumlsum_imputs, we increment every entry by the last entry which reflects the sum of all initial frequencies. And here lies the problem.
+
+Lets do a simulation of the algorithm here on paper, its a handy approach to better understand an algorithm. It is called [Dry Run Testing](https://en.wikipedia.org/wiki/Dry_run_(testing)) although the german wiki-page is much better! ([Schreibtischtest](https://de.wikipedia.org/wiki/Schreibtischtest))
 
 Lets think about an easy input
 `[1,2,3]` 
