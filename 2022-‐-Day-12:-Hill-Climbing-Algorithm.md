@@ -34,7 +34,7 @@ This path reaches the goal in 31 steps, the fewest possible.
     * a) Create a domain model for this problem (remember: communicate the domain, not your source-code ideas!)
     * b) Create a class diagram for this problem. (remember: identify classes, fields and methods)
     * c) Create a paper prototype of a UI that graphically renders the height-map and the path that you found.
-    * d) Do a test-driven implementation for reading the heightmap into the datastructure you modeled above. Start from the most easy set of functionality and work your way to parsing a fully fledged heightmap. Let new tests drive your implementation! ([use pytest](https://docs.pytest.org/en/7.4.x/getting-started.html))
+    * d) (OPTIONAL) Do a test-driven implementation for reading the heightmap into the datastructure you modeled above. Start from the most easy set of functionality and work your way to parsing a fully fledged heightmap. Let new tests drive your implementation! ([use pytest](https://docs.pytest.org/en/7.4.x/getting-started.html))
 
 ## Part 2
 As you walk up the hill, you suspect that the Elves will want to turn this into a hiking trail. The beginning isn't very scenic, though; perhaps you can find a better starting point.
