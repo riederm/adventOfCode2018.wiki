@@ -36,6 +36,10 @@ This path reaches the goal in 31 steps, the fewest possible.
     * c) Create a paper prototype of a UI that graphically renders the height-map and the path that you found.
     * d) (OPTIONAL) Do a test-driven implementation for reading the heightmap into the datastructure you modeled above. Start from the most easy set of functionality and work your way to parsing a fully fledged heightmap. Let new tests drive your implementation! ([use pytest](https://docs.pytest.org/en/7.4.x/getting-started.html))
 
+- :calendar: Task#2 (until Nov, 27th): 
+    * there will be a upload on github, with a model + class diagram
+    * a) Do a test-driven implementation for reading the heightmap into the datastructure you modeled above. Start from the most easy set of functionality and work your way to parsing a fully fledged heightmap. Let new tests drive your implementation! ([use pytest](https://docs.pytest.org/en/7.4.x/getting-started.html))
+    * b) implement a brute force walker, that does not run in circles
 ## Part 2
 As you walk up the hill, you suspect that the Elves will want to turn this into a hiking trail. The beginning isn't very scenic, though; perhaps you can find a better starting point.
 
